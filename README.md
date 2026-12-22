@@ -1,4 +1,4 @@
-# Deskmate
+# OtomoDesk
 
 Windows のデスクトップに置く、ローカル AI の相棒です。キャラクターの窓から、チャット・画面の文字の翻訳・会議の録音と文字起こし・読み上げを使えます。AI は、使う人が用意した受け口（Ollama・llama.cpp・LM Studio などの OpenAI 互換の API）を呼びます。
 
@@ -6,7 +6,7 @@ Windows のデスクトップに置く、ローカル AI の相棒です。キ�
 
 ## 入れ方
 
-1. [Releases](https://github.com/Kmseng/deskmate-releases/releases/latest) から `Deskmate_<版>_x64-setup.exe` を取ります
+1. [Releases](https://github.com/Kmseng/otomodesk-releases/releases) から `OtomoDesk_<版>_x64-setup.exe` を取ります（0.64.167 までの版は、前の名前の Deskmate です）
 2. 開いて、使用許諾に同意して入れます（管理者は要りません）。署名していないので、「Windows によって PC が保護されました」と出たら「詳細情報」→「実行」を押します
 3. 初めて起動すると設定が開きます。AI の受け口（URL とモデル）を登録してください
 
